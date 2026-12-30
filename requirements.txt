@@ -1,0 +1,8 @@
+streamlit>=1.50
+pymupdf
+python-dotenv
+chromadb
+sentence-transformers
+google-genai
+groq
+pytest
